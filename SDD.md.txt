@@ -1,0 +1,11 @@
+PROCEDURE Login(username, password)
+    IF username = "" OR password = "" THEN
+        RETURN "Please enter username and password"
+    ELSE
+        IF VerifyCredentials(username, password) = TRUE THEN
+            RETURN "Login Successful"
+        ELSE
+            RETURN "Invalid Username or Password"
+        END IF
+    END IF
+END PROCEDURE
