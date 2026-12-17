@@ -53,5 +53,5 @@ https://www.figma.com/proto/QLk28rfvjNcSTBTlWLEvSZ/e-Eats-Mobile-App-Prototype?n
 
 This project focuses on the system design, software architecture, database design, and mobile app prototype.
 
-Project Status: Phase D completed by Partner A
+Project Status: Phase D completed by anas
 
