@@ -1,0 +1,12 @@
+PROCEDURE Register(name, email, password)
+    IF name = "" OR email = "" OR password = "" THEN
+        RETURN "Please complete all fields"
+    ELSE
+        IF CheckExistingEmail(email) = TRUE THEN
+            RETURN "Email already registered"
+        ELSE
+            SaveUser(name, email, password)
+            RETURN "Registration Successful"
+        END IF
+    END IF
+END PROCEDURE
