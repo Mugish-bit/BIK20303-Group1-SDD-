@@ -1,0 +1,13 @@
+PROCEDURE SearchFood(keyword)	
+    IF keyword = "" THEN
+        RETURN "Please enter food name"
+    ELSE
+        results = FindFood(keyword)
+
+        IF results IS EMPTY THEN
+            RETURN "No food found"
+        ELSE
+            RETURN results
+        END IF
+    END IF	
+END PROCEDURE
